@@ -1,0 +1,5 @@
+P-X is a separate, minimal VLESS panel project. It is not a continuation of RX PANEL.
+
+This repository contains no user credentials or pre-generated client UUID. A UUID is created at runtime, then shared by the Xray inbound and the panel's VLESS URI. Attach persistent storage at /data (Railway Volume) or set CLIENT_UUID if the same client identifier must survive a redeploy.
+
+The panel intentionally has no login. Anyone who can access its public URL can retrieve the VLESS configuration.
